@@ -3,12 +3,12 @@ plugins {
 }
 
 android {
-    namespace 'iq.cosmostore.app'
+    namespace 'com.cosmostore.app'
     compileSdk 34
 
     defaultConfig {
-        applicationId "iq.cosmostore.app"
-        minSdk 23
+        applicationId "com.cosmostore.app"
+        minSdk 24
         targetSdk 34
         versionCode 1
         versionName "1.0"
@@ -18,9 +18,17 @@ android {
         release {
             minifyEnabled false
         }
+        debug {
+            minifyEnabled false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
     }
 }
 
 dependencies {
-    implementation 'androidx.appcompat:appcompat:1.7.0'
+    implementation 'androidx.appcompat:appcompat:1.6.1'
 }
